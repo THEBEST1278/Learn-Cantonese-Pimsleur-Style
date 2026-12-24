@@ -456,7 +456,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e6817755cb` | 你啲廣東話好好呀！ | nei5 di1 gwong2 dung1 waa2 hou2 hou2 aa3! | your Cantonese is very good! |  |
 | `350255cb47` | 邊度係呀！ | bin1 dou6 hai6 aa3! | oh, not at all (answer to praise) |  |
 | `48f4250934` | 你好！你叫咩名呀？ | nei5 hou2! nei5 giu3 me1 meng2 aa3? | conversation: Hello! What's your name? |  |
-| `6328d49c03` | 我叫安娜。你呢？ | ngo5 giu3 on1 naa4. nei5 ne1? | conversation: My name is {David/Anna}. And you? |  |
+| `6328d49c03` | 我叫安娜。你呢？ | ngo5 giu3 on1 naa4. nei5 ne1? | conversation: My name is Anna. And you? |  |
 | `e387a4b6c0` | 我姓陳。你係邊度人呀？ | ngo5 sing3 can4. nei5 hai6 bin1 dou6 jan4 aa3? | conversation: My surname is Chan. Where are you from? |  |
 | `de1b6d9184` | 我係美國人。我學緊廣東話。 | ngo5 hai6 mei5 gwok3 jan4. ngo5 hok6 gan2 gwong2 dung1 waa2. | conversation: I'm American. I'm learning Cantonese. |  |
 | `d085d2290a` | 邊度係呀！好高興識到你。 | bin1 dou6 hai6 aa3! hou2 gou1 hing3 sik1 dou2 nei5. | conversation: Oh, not at all! Nice to meet you. |  |
