@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 945 recorded so far.
+For a man: these are the forms a man says. 0 of 959 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1145,3 +1145,22 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7d742a7f9f` | 雪 | syut3 | example for yut: snow |  |
 | `69e859b290` | 出 | ceot1 | name of eot (letter) |  |
 | `ae32479a6c` | 恤 | seot1 | example for eot: a shirt (as in T-shirt) |  |
+
+## Short texts
+
+| File name | Cantonese | Jyutping | Meaning | Recorded |
+|---|---|---|---|---|
+| `50cbd83cc4` | 營業中 | jing4 jip6 zung1 | Signs in town: Open |  |
+| `3f8bb5dc36` | 今日休息 | gam1 jat6 jau1 sik1 | Signs in town: Closed today |  |
+| `dc17b7c7f7` | 洗手間 | sai2 sau2 gaan1 | Signs in town: Toilet |  |
+| `e45471e417` | 你好！對唔住，我遲到喇。 | nei5 hou2! deoi3 m4 zyu6, ngo5 ci4 dou3 laa3. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `61d3edbf85` | 落緊好大雨。 | lok6 gan2 hou2 daai6 jyu5. | A friend who's late: It's raining a lot. |  |
+| `1032b4ee30` | 我喺巴士度。 | ngo5 hai2 baa1 si2 dou6. | A friend who's late: I'm on the bus. |  |
+| `f836e94f75` | 十分鐘之後，我會到咖啡店。 | sap6 fan1 zung1 zi1 hau6, ngo5 wui5 dou3 gaa3 fe1 dim3. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `8db845c0ac` | 我好肚餓！等陣見！ | ngo5 hou2 tou5 ngo6! dang2 zan6 gin3! | A friend who's late: I'm very hungry! See you soon! |  |
+| `da4d3dd5ce` | 有一日，阿美去街市。 | jau5 jat1 jat6, aa3 mei5 heoi3 gaai1 si5. | The lost wallet: One day Mei went to the market. |  |
+| `92ce3f4ce9` | 突然間，佢話："我個銀包喺邊度呀？" | dat6 jin4 gaan1, keoi5 waa6: ngo5 go3 ngan4 baau1 hai2 bin1 dou6 aa3? | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `2a51960a04` | 佢好擔心。 | keoi5 hou2 daam1 sam1. | The lost wallet: She was very worried. |  |
+| `fed43e7b01` | 有個男人話："呢個係咪你嘅銀包呀？" | jau5 go3 naam4 jan2 waa6: ni1 go3 hai6 mai6 nei5 ge3 ngan4 baau1 aa3? | The lost wallet: A man said: “Is this your wallet?” |  |
+| `380bcaf5c7` | "係呀！多謝！"阿美話。 | hai6 aa3! do1 ze6! aa3 mei5 waa6. | The lost wallet: “Yes! Thank you!” said Mei. |  |
+| `13663b5d92` | 最後佢好開心。"感謝神！" | zeoi3 hau6 keoi5 hou2 hoi1 sam1. gam2 ze6 san4! | The lost wallet: In the end she was happy. “Thank God!” |  |

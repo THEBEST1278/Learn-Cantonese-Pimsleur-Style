@@ -123,6 +123,7 @@ app/lexicon.js          the words of the course and their meanings
 app/letters.js          Jyutping and the six tones, for the Letters tab
 app/tones.js            the tone chart, tone sets and sound pairs
 app/drills.js           sentences for Listen: New sentences, Build, Fill in the blank, Write what you hear
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        how characters are built, and the word families (Words › Families)
 app/songs.js            the songs
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)

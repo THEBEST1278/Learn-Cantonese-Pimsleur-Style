@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 945 recorded so far.
+For a woman: these are the forms a woman says. 0 of 974 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1145,3 +1145,37 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7d742a7f9f` | 雪 | syut3 | example for yut: snow |  |
 | `69e859b290` | 出 | ceot1 | name of eot (letter) |  |
 | `ae32479a6c` | 恤 | seot1 | example for eot: a shirt (as in T-shirt) |  |
+
+## Short texts
+
+| File name | Cantonese | Jyutping | Meaning | Recorded |
+|---|---|---|---|---|
+| `50cbd83cc4` | 營業中 | jing4 jip6 zung1 | Signs in town: Open |  |
+| `3f8bb5dc36` | 今日休息 | gam1 jat6 jau1 sik1 | Signs in town: Closed today |  |
+| `dc17b7c7f7` | 洗手間 | sai2 sau2 gaan1 | Signs in town: Toilet |  |
+| `680e85baf2` | 你好！我叫安娜。 | nei5 hou2! ngo5 giu3 on1 naa4. | Anna introduces herself: Hello! My name is Anna. |  |
+| `f93acc3cac` | 我住喺九龍。 | ngo5 zyu6 hai2 gau2 lung4. | Anna introduces herself: I live in Kowloon. |  |
+| `fa0306888e` | 我三十歲，我係老師。 | ngo5 saam1 sap6 seoi3, ngo5 hai6 lou5 si1. | Anna introduces herself: I'm thirty, and I'm a teacher. |  |
+| `7a48e9b62f` | 我結咗婚，有兩個小朋友。 | ngo5 git3 zo2 fan1, jau5 loeng5 go3 siu2 pang4 jau5. | Anna introduces herself: I'm married and I have two children. |  |
+| `c69169e78c` | 唔該你去街市。 | m4 goi1 nei5 heoi3 gaai1 si5. | A shopping list: Please go to the market. |  |
+| `81b7aeb8c3` | 我哋要麵包、牛奶同雞蛋。 | ngo5 dei6 jiu3 min6 baau1, ngau4 naai5 tung4 gai1 daan2. | A shopping list: We need bread, milk and eggs. |  |
+| `4affadea10` | 仲要一公斤番茄。 | zung6 jiu3 jat1 gung1 gan1 faan1 ke2. | A shopping list: And a kilo of tomatoes. |  |
+| `db412a042e` | 唔好買魚，太貴喇。 | m4 hou2 maai5 jyu4, taai3 gwai3 laa3. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `b7fe8ebe3f` | 唔該！今晚見。 | m4 goi1! gam1 maan5 gin3. | A shopping list: Thank you! See you this evening. |  |
+| `edbe6f687b` | 你好！我而家喺澳門。 | nei5 hou2! ngo5 ji4 gaa1 hai2 ou3 mun2. | A message from Macau: Hi! I'm in Macau now. |  |
+| `78ea168187` | 我第一次嚟呢度，好靚呀！ | ngo5 dai6 jat1 ci3 lai4 ni1 dou6, hou2 leng3 aa3! | A message from Macau: This is my first time here, and it's very beautiful. |  |
+| `48058926ad` | 尋日我去咗博物館。 | cam4 jat6 ngo5 heoi3 zo2 bok3 mat6 gun2. | A message from Macau: Yesterday I went to the museum. |  |
+| `c1bc4952f6` | 啲嘢好好食，又好平。 | di1 je5 hou2 hou2 sik6, jau6 hou2 peng4. | A message from Macau: The food is very good, and it's cheap. |  |
+| `595b4e1acc` | 聽日會落雨，所以我會留喺酒店。 | ting1 jat6 wui5 lok6 jyu5, so2 ji5 ngo5 wui5 lau4 hai2 zau2 dim3. | A message from Macau: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `0821a12b4f` | 我好掛住你！ | ngo5 hou2 gwaa3 zyu6 nei5! | A message from Macau: I miss you! |  |
+| `2c23752587` | 你好呀，乖！你今日點呀？ | nei5 hou2 aa3, gwaai1! nei5 gam1 jat6 dim2 aa3? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `8ae0293c12` | 媽媽話你發燒。 | maa4 maa1 waa6 nei5 faat3 siu1. | A message from Grandma: Your mum says you have a fever. |  |
+| `837525d58d` | 飲茶，瞓多啲。 | jam2 caa4, fan3 do1 di1. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `51bb5a5b5a` | 聽日唔好返工。 | ting1 jat6 m4 hou2 faan1 gung1. | A message from Grandma: Don't go to work tomorrow. |  |
+| `785b6e35bc` | 早日康復！願神祝福你！ | zou2 jat6 hong1 fuk6! jyun6 san4 zuk1 fuk1 nei5! | A message from Grandma: Get well soon. God bless you! |  |
+| `da4d3dd5ce` | 有一日，阿美去街市。 | jau5 jat1 jat6, aa3 mei5 heoi3 gaai1 si5. | The lost wallet: One day Mei went to the market. |  |
+| `92ce3f4ce9` | 突然間，佢話："我個銀包喺邊度呀？" | dat6 jin4 gaan1, keoi5 waa6: ngo5 go3 ngan4 baau1 hai2 bin1 dou6 aa3? | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `2a51960a04` | 佢好擔心。 | keoi5 hou2 daam1 sam1. | The lost wallet: She was very worried. |  |
+| `fed43e7b01` | 有個男人話："呢個係咪你嘅銀包呀？" | jau5 go3 naam4 jan2 waa6: ni1 go3 hai6 mai6 nei5 ge3 ngan4 baau1 aa3? | The lost wallet: A man said: “Is this your wallet?” |  |
+| `380bcaf5c7` | "係呀！多謝！"阿美話。 | hai6 aa3! do1 ze6! aa3 mei5 waa6. | The lost wallet: “Yes! Thank you!” said Mei. |  |
+| `13663b5d92` | 最後佢好開心。"感謝神！" | zeoi3 hau6 keoi5 hou2 hoi1 sam1. gam2 ze6 san4! | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -814,3 +814,26 @@ return {
 };
 })();
 if (typeof module !== "undefined") module.exports = window.LEXICON;
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "營": { en: "to run a business (營業中: open)", match: [] },
+  "休": { en: "to rest (休息: to rest, closed)", match: [] },
+  "息": { en: "to rest (休息: to rest, closed)", match: [] },
+  "之": { en: "(十分鐘之後: in ten minutes)", match: [] },
+  "後": { en: "after (十分鐘之後: in ten minutes)", match: [] },
+  "店": { en: "a shop (咖啡店: a café)", match: [] },
+  "包": { en: "a bun; a bag (麵包: bread, 銀包: wallet)", match: [] },
+  "蛋": { en: "an egg (雞蛋: egg)", match: [] },
+  "公": { en: "public (公斤: a kilo)", match: [] },
+  "番": { en: "(番茄: tomato)", match: [] },
+  "茄": { en: "(番茄: tomato)", match: [] },
+  "澳": { en: "(澳門: Macau)", match: [] },
+  "博": { en: "wide (博物館: museum)", match: [] },
+  "物": { en: "a thing (博物館: museum)", match: [] },
+  "館": { en: "a hall, a building (博物館: museum)", match: [] },
+  "復": { en: "to return (康復: to recover, get well)", match: [] },
+  "阿": { en: "(goes before a name: 阿美)", match: [] },
+  "美": { en: "beautiful; Mei (a name)", match: ["mei"] },
+  "銀": { en: "silver; money (銀包: wallet)", match: [] },
+});
